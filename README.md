@@ -74,7 +74,10 @@ The production source code is maintained in a private repository.
 - Visual Studio Code
 - OpenAI Codex
 - Claude Code
+- Google Antigravity
 - ChatGPT
+- Claude
+- Google Gemini
 - Git and GitHub
 - PowerShell
 - PostgreSQL
