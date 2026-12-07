@@ -24,7 +24,7 @@ My engineering workflow combines AI-assisted development with product ownership,
 
 **Production Online Education Platform**
 
-[Visit live platform](https://baikalstudy.ru)
+[Visit live platform](https://baikalstudy.ru) | [Technical Case Study](https://github.com/vulandaev/baikal-academy-case-study)
 
 Designed, built, and launched an end-to-end education platform supporting individual and group learning, student enrollment, scheduling, payment processing, financial management, and automated tax receipt generation.
 
